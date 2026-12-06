@@ -1,0 +1,17 @@
+/out/
+/bin/
+/build/
+/dist/
+/target/
+*.class
+*.jar
+
+*.log
+
+.idea/
+.vscode/
+.classpath
+.project
+.settings/
+
+*.swp
