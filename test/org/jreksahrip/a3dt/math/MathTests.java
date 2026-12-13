@@ -5,5 +5,6 @@ public final class MathTests {
 
 	public static void run() {
 		VecTests.run();
+		Mat4Tests.run();
 	}
 }
