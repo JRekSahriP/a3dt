@@ -165,7 +165,7 @@ public final class Scene3DPanel extends JPanel {
 				}
 				int x = event.getX();
 				int y = event.getY();
-				orbit.rotate((x - lastMouseX) * 0.5f, (y - lastMouseY) * 0.5f);
+				orbit.rotate((lastMouseX - x) * 0.5f, (y - lastMouseY) * 0.5f);
 				lastMouseX = x;
 				lastMouseY = y;
 				repaint();
