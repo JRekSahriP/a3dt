@@ -9,6 +9,7 @@ public final class SceneTests {
 		TransformTests.run();
 		MeshTests.run();
 		MeshBuilderTests.run();
+		LinesTests.run();
 		CameraTests.run();
 		SceneNodeTests.run();
 		testScene();

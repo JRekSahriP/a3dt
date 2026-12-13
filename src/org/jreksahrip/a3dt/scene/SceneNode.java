@@ -10,6 +10,7 @@ public final class SceneNode {
 	private SceneNode parent;
 	private Transform transform = new Transform();
 	private Mesh mesh;
+	private Lines lines;
 	private Material material;
 	private boolean visible = true;
 
@@ -68,6 +69,15 @@ public final class SceneNode {
 
 	public SceneNode mesh(Mesh mesh) {
 		this.mesh = mesh;
+		return this;
+	}
+
+	public Lines lines() {
+		return lines;
+	}
+
+	public SceneNode lines(Lines lines) {
+		this.lines = lines;
 		return this;
 	}
 
