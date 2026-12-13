@@ -7,5 +7,7 @@ public final class RenderTests {
 		FramebufferTests.run();
 		ClipperTests.run();
 		RasterizerTests.run();
+		FlatShaderTests.run();
+		RendererTests.run();
 	}
 }
