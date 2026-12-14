@@ -1,5 +1,7 @@
 # a3dt
 
+3D software rasterizer and scene graph for Java with a Swing component.
+
 ## Requirements
 JDK 17+
 
